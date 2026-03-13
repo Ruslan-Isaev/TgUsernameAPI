@@ -1,6 +1,6 @@
-# tg-resolver
+# Username API
 
-Полностью асинхронный REST API на Rust, который резолвит Telegram username → user_id через **MTProto** (не Bot HTTP API).
+Полностью асинхронный REST API на Rust, который резолвит Telegram username → user_id через **MTProto**.
 
 ## Стек
 
@@ -20,8 +20,8 @@
 
 | Переменная | Где взять |
 |---|---|
-| `TG_API_ID` | https://my.telegram.org/apps |
-| `TG_API_HASH` | https://my.telegram.org/apps |
+| `TG_API_ID` | https://my.telegram.org/ |
+| `TG_API_HASH` | https://my.telegram.org/ |
 | `TG_BOT_TOKEN` | [@BotFather](https://t.me/BotFather) |
 
 ### 2. Настрой окружение
